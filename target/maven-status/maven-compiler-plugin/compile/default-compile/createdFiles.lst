@@ -1,0 +1,4 @@
+com\poly\rest\RestRouter.class
+com\poly\rest\Person.class
+com\poly\rest\PersonService.class
+com\poly\rest\PersonServiceImpl.class
